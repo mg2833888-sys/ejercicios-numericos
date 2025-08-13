@@ -1,0 +1,9 @@
+sumar
+print (f"sumar" (f"2 + 2")
+input ("resultado 4")
+
+restar
+print (f"el resultado de la resta es 5-2 ")
+input (f"resultado de la resta")
+
+divison
