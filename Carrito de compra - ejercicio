@@ -1,0 +1,21 @@
+lista = []
+
+print("1)agregar un articulo al carrito\n2)ver el carrito\n3)eliminar un articulo\n4)calcular el total\n5)salir")
+decision = int(input("que desea hacer: "))
+
+while decision != 5:
+    if decision == 1:
+        producto = input("que desea agregar: ")
+        valor = int(input("ingrese el costo del producto: "))
+        lista.append(producto)
+        lista.append(valor)
+        
+        print("1)agregar un articulo al carrito\n2)ver el carrito\n3)eliminar un articulo\n4)calcular el total\n5)salir")
+        decision = int(input("que desea hacer: "))
+        
+        
+    elif decision == 2:
+            for i in lista:
+                print(f"{lista[0]} = {lista[1]}")
+                print("1)agregar un articulo al carrito\n2)ver el carrito\n3)eliminar un articulo\n4)calcular el total\n5)salir")
+                decision = int(input("que desea hacer: "))
